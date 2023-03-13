@@ -8,7 +8,7 @@
 
 |  | **설명 및 부가사항** | **사진** |
 |---|---|---|
-|이름| 이가은(李佳垠) | ![IMG_1159](https://user-images.githubusercontent.com/114054957/224664326-64a0e037-3103-4bcf-8a6a-33ea7b337de4.jpeg){:width="300" height = "450" |
+|이름| 이가은(李佳垠) | ![IMG_1159](https://user-images.githubusercontent.com/114054957/224664326-64a0e037-3103-4bcf-8a6a-33ea7b337de4.jpeg){:width="300" height = "450"} |
 
 
 * 이름:
