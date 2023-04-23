@@ -1,6 +1,5 @@
 
-> 
-**이가은(李佳垠)/LeeGaEun **  
+> 이가은(李佳垠)/LeeGaEun 
 2002.05.21   
 이메일: <rkdms1305@naver.com>   
 전화번호: 010-xxxx-xxxx   
@@ -9,7 +8,10 @@
 
 
 > 
->> 
+>> _주 사용 언어_   
+HTML (front end)   
+PYTHON (back end)   
+MY SQL (database)
 >>> 
 >>>>
 
@@ -30,10 +32,7 @@ _자격증_
 
 
 
-_주 사용 언어_   
-HTML (front end)   
-PYTHON (back end)   
-MY SQL (database)
+
 
 
 **Off The Record**
