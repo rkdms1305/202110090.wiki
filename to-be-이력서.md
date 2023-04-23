@@ -24,7 +24,7 @@ MY SQL (database)
 
 
 
-**활동**   
+#####**활동**   
 
 android studio를 사용하여 뭔갈 했었눈데 기억이 나지 않는다,,   
 java를 사용하여 ㅇㅣ것도 뭘 했었는데,,,,   
@@ -43,7 +43,7 @@ wire shark를 사용하여,,,,
 
 
 
-**Off The Record**
+######**Off The Record**
 보유 자격증의 
 
 
