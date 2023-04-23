@@ -35,6 +35,7 @@ raspvery pi 4를 사용하여 Maria DB구축 해보기
 arduino uno를 사용하여 주요 센서들 연결및 시리얼 통신 시키기
 javascript 난독화 코드를  vmware환경에서 Malzilla를 사용하여 분석   
 wire shark 를 사용하여 TCP패킷 분석 
+
  
 너무 어렵다 활동 적기....
 ```
