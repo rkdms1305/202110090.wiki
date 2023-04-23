@@ -1,5 +1,5 @@
 
-> 이가은(李佳垠)/LeeGaEun 
+> 이가은(李佳垠)/LeeGaEun    
 2002.05.21   
 이메일: <rkdms1305@naver.com>   
 전화번호: 010-xxxx-xxxx   
@@ -9,7 +9,7 @@ HTML (front end)
 PYTHON (back end)   
 MY SQL (database)     
    
-_자격증_   
+>>_자격증_   
 정보처리기사   
 빅데이터분석기사   
 정보보안산업기사   
