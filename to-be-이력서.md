@@ -23,9 +23,6 @@ MY SQL (database)
 빅데이터분석기사   
 정보보안산업기사   
 ```
->> 
->>>>
-
 
 
 #### 활동  
@@ -38,17 +35,6 @@ arduino uno를 사용하여,,,,
 javascript난독화 코드를 Malzilla와 ..   
 wire shark를 사용하여,,,,   
 
-
-
-
-
-
-
-
-
-
-##### **Off The Record**
-보유 자격증의 
 
 
 
