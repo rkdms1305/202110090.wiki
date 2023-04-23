@@ -1,4 +1,10 @@
 
+이가은(李佳垠)/LeeGaEun
+2002.05.21
+이메일: <rkdms1305@naver.com>   
+전화번호: 010-xxxx-xxxx   
+깃허브:<github.com.rkdms1305>   
+
 
 
 > 
@@ -22,10 +28,6 @@ _자격증_
 정보보안산업기사   
 
 
-이메일: <rkdms1305@naver.com>   
-전화번호: 010-xxxx-xxxx   
-깃허브:<github.com.rkdms1305>   
-
 
 _주 사용 언어_   
 HTML (front end)   
@@ -33,5 +35,16 @@ PYTHON (back end)
 MY SQL (database)
 
 
-Off The Record
+**Off The Record**
+보유 자격증의 
+
+
+**활동**
+android studio를 사용하여 뭔갈 했었눈데 기억이 나지 않는다,,
+java를 사용하여 ㅇㅣ것도 뭘 했었는데,,,,
+html을 사용하여,,,,,
+raspvery pi 4를 사용하여 Maria DB,phyton하고,,,,
+arduino uno를 사용하여,,,,
+javascript난독화 코드를 Malzilla와 ..
+wire shark를 사용하여,,,,
 
