@@ -10,12 +10,12 @@
 
 
 
-### _주 사용 언어_   
+##### _주 사용 언어_   
 HTML (front end)   
 PYTHON (back end)   
 MY SQL (database)     
    
-_자격증_   
+##### _자격증_   
 정보처리기사   
 빅데이터분석기사   
 정보보안산업기사   
