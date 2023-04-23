@@ -27,9 +27,9 @@ _자격증_
 깃허브:<github.com.rkdms1305>
 
 
-_주 사용 언어_
-HTML(front end)
-PYTHON(back end)
+_주 사용 언어_   
+HTML(front end)   
+PYTHON(back end)   
 MY SQL(database)
 
 
