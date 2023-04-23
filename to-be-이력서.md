@@ -21,13 +21,13 @@ MY SQL (database)
 
 
 **활동**
-   android studio를 사용하여 뭔갈 했었눈데 기억이 나지 않는다,,
-   java를 사용하여 ㅇㅣ것도 뭘 했었는데,,,,
-   html을 사용하여,,,,,
-   raspvery pi 4를 사용하여 Maria DB,phyton하고,,,,
-   arduino uno를 사용하여,,,,
-   javascript난독화 코드를 Malzilla와 ..
-   wire shark를 사용하여,,,,
+android studio를 사용하여 뭔갈 했었눈데 기억이 나지 않는다,,   
+java를 사용하여 ㅇㅣ것도 뭘 했었는데,,,,   
+html을 사용하여,,,,,   
+raspvery pi 4를 사용하여 Maria DB,phyton하고,,,,   
+arduino uno를 사용하여,,,,   
+javascript난독화 코드를 Malzilla와 ..   
+wire shark를 사용하여,,,,   
 
 
 
