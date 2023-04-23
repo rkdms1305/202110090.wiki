@@ -35,6 +35,7 @@ raspvery pi 4를 사용하여 Maria DB,phyton하고,,,,
 arduino uno를 사용하여,,,,   
 javascript난독화 코드를 Malzilla와 ..   
 wire shark를 사용하여,,,,   
+너무 어렵다 활동 적기....
 ```
 
 
