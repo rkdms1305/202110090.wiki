@@ -10,10 +10,12 @@
 
 
 
-##### 주 사용 언어    
+##### 주 사용 언어   
+``` 
 HTML (front end)   
 PYTHON (back end)   
-MY SQL (database)     
+MY SQL (database)   
+```  
    
 ##### **자격증**   
 정보처리기사   
